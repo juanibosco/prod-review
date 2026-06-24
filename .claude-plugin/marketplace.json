@@ -1,0 +1,26 @@
+{
+  "name": "juanibosco",
+  "owner": {
+    "name": "webuuq",
+    "email": "jbosco@webuuq.com",
+    "url": "https://github.com/juanibosco/prod-review"
+  },
+  "metadata": {
+    "description": "webuuq internal Claude Code marketplace.",
+    "version": "0.1.0"
+  },
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-db"
+  ],
+  "plugins": [
+    {
+      "name": "prod-review",
+      "source": "./",
+      "description": "Parallel multi-area production-readiness audit with weighted scoring and a phased go-live plan.",
+      "category": "development",
+      "dependencies": [
+        { "name": "claude-db", "marketplace": "claude-db" }
+      ]
+    }
+  ]
+}

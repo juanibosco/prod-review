@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://webuuq/prod-review/area-result.schema.json",
+  "title": "Production Readiness Area Result",
+  "description": "The single object every area agent returns. The spine skill aggregates these; it does not re-judge.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["area", "key", "weight", "score", "scoreRationale", "skillUsed", "findings", "blockers", "summary"],
+  "properties": {
+    "area": { "type": "string", "description": "Human label, e.g. 'Security'." },
+    "key": {
+      "type": "string",
+      "enum": ["code", "data", "sec", "test", "load", "obs", "cicd", "docs", "deploy"]
+    },
+    "weight": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "score": { "type": "integer", "minimum": 0, "maximum": 100, "description": "Computed via the severity rubric, not estimated." },
+    "scoreRationale": { "type": "string", "description": "One sentence tying score to the severity mix." },
+    "skillUsed": { "type": "boolean", "description": "true if the source skill was installed and invoked; false if analyzed directly." },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "severity", "evidenceStatus", "evidence", "recommendation", "effort", "phase"],
+        "properties": {
+          "id": { "type": "string", "description": "AREA-NNN, e.g. SEC-001." },
+          "title": { "type": "string" },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low", "info"] },
+          "evidenceStatus": { "type": "string", "enum": ["found", "not_configured", "not_applicable"] },
+          "evidence": { "type": "string", "description": "path:line or quoted config key when found; literally 'NO EVIDENCE FOUND' when not_configured." },
+          "recommendation": { "type": "string" },
+          "effort": { "type": "string", "enum": ["S", "M", "L"] },
+          "phase": { "type": "integer", "enum": [0, 1, 2, 3] }
+        }
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Finding ids that are go-live blockers (every critical)."
+    },
+    "summary": { "type": "string", "description": "2-4 sentence area verdict." }
+  }
+}

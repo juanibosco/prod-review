@@ -1,0 +1,12 @@
+# Transient prod-review working dir: inventory snapshot + per-area agent results.
+# Regenerated every run by repo_inventory.py and the orchestrator.
+.prod-review/
+
+# NOTE: docs/prod-readiness/ is intentionally NOT ignored — the dated reports
+# (and their <date>.results.json state) are versioned so they stay diffable.
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
