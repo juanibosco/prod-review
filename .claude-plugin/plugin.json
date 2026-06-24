@@ -24,9 +24,6 @@
     "gcp",
     "orchestration"
   ],
-  "commands": "./commands/",
-  "agents": "./agents/",
-  "skills": "./skills/",
   "dependencies": [
     { "name": "claude-db", "marketplace": "claude-db" }
   ]
