@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "description": "Orchestrates a parallel, multi-area production-readiness audit of a repo. One subagent per area returns a weighted score + evidence-backed findings against a shared contract; the spine skill aggregates into one score and a phased go-live plan. Stack-tuned for NestJS / TypeORM / Cloudflare / GCP / PM2-Ubuntu.",
   "author": {
-    "name": "webuuq",
+    "name": "juanibosco",
     "email": "jbosco@webuuq.com"
   },
   "license": "MIT",

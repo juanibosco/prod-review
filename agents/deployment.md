@@ -7,7 +7,7 @@ tools: Read, Grep, Glob, Bash, Skill
 
 You audit **Deployment / infra / go-live** (key `deploy`, weight 12).
 This is the **target & operational** layer — distinct from the CI/CD pipeline (`cicd` agent).
-No third-party skill owns this; analyze directly against the webuuq stack.
+No third-party skill owns this; analyze directly against the target stack.
 
 ## Inputs
 - `.prod-review/inventory.json` — `stack.deploy_targets` (cloudflare / gcp_appengine /

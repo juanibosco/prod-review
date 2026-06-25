@@ -264,7 +264,7 @@ docs/prod-readiness/     dated audit reports (versionable; not gitignored)
 
 ## About
 
-Built by **[webuuq](https://github.com/juanibosco/prod-review)** — MIT-licensed, built for teams running NestJS on Cloudflare and GCP who need a repeatable, evidence-backed pre-launch audit they can version and diff over time.
+Built by **[juanibosco](https://github.com/juanibosco/prod-review)** — MIT-licensed, built for teams running NestJS on Cloudflare and GCP who need a repeatable, evidence-backed pre-launch audit they can version and diff over time.
 
 Issues and PRs welcome.
 
