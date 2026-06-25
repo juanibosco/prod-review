@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juanibosco/prod-review/main/assets/images/hero.png" alt="prod-review — production readiness audit plugin for Claude Code" width="840">
+</p>
+
 <h1 align="center">prod-review</h1>
 
 <p align="center">
