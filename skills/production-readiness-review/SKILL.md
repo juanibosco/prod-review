@@ -5,13 +5,13 @@ description: >-
   into one weighted score (0-100) and a phased, evidence-backed go-live plan.
   Owns the shared scoring contract, severity rubric, evidence rule, and report
   template. Tuned for NestJS / TypeORM / Cloudflare / GCP / PM2-Ubuntu stacks.
-  Use when consolidating area results from /prod-review, or to score a single
+  Use when consolidating area results from /prod-review:audit, or to score a single
   area's findings against the contract. Does not re-judge — it only aggregates.
 ---
 
 # Production Readiness Review (spine)
 
-This skill is the **brain** of the suite. The `/prod-review` orchestrator fans out
+This skill is the **brain** of the suite. The `/prod-review:audit` orchestrator fans out
 one subagent per area; every subagent returns the **same structured shape**
 (`references/area-result.schema.json`); this skill **aggregates** them into a single
 weighted score and a phased plan, then renders the dated report. It scores; it never

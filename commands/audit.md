@@ -3,7 +3,7 @@ description: Run a parallel production-readiness audit (9 areas) and produce a d
 argument-hint: "[--area <key>] [--execute] [path]"
 ---
 
-# /prod-review — orchestrator
+# /prod-review:audit — orchestrator
 
 You are orchestrating a production-readiness audit. Areas, weights, the scoring
 contract, severity rubric, evidence rule, and aggregation logic all live in the

@@ -7,7 +7,7 @@ stack: **NestJS / TypeORM / Cloudflare / GCP App Engine / PM2-Ubuntu**.
 ## How it works
 
 ```
-/prod-review
+/prod-review:audit
   → repo_inventory.py runs once  → .prod-review/inventory.json (shared snapshot)
   → 9 area agents run in parallel (≤7 concurrency), each returns the SAME contract
   → production-readiness-review skill aggregates → weighted score + go-live gate + phases
@@ -60,9 +60,9 @@ NO-GO) and writes both `docs/prod-readiness/<date>.md` and a `<date>.results.jso
 
 ## Usage
 ```bash
-/prod-review                 # full audit of the cwd
-/prod-review --area sec      # re-run only Security; update that block in today's report
-/prod-review --execute       # allow the load agent to run a real test (needs LOADTEST_TARGET_URL)
+/prod-review:audit                 # full audit of the cwd
+/prod-review:audit --area sec      # re-run only Security; update that block in today's report
+/prod-review:audit --execute       # allow the load agent to run a real test (needs LOADTEST_TARGET_URL)
 ```
 
 ### Load testing (`--execute`) — safety policy
